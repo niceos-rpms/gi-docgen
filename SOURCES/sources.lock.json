@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gi_docgen-2025.3.tar.gz",
+      "gost12": "ce34275e74742fe69d33a9be8e984d77593c281151814885b03e3d4ec8c749fd",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gi_docgen-2025.3.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/g/gi-docgen/gi_docgen-2025.3.tar.gz",
+      "sha256": "2fdb4f0f6b61184ab862fcfb41dafe1a795636de9fd8d21a8ca4feea3b6bf858",
+      "size": 2533727,
+      "token": "https://files.pythonhosted.org/packages/source/g/gi-docgen/gi_docgen-2025.3.tar.gz",
+      "wanted": "gi_docgen-2025.3.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gi-docgen",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2025.3-1",
+    "name": "gi-docgen",
+    "release": "1",
+    "version": "2025.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gi-docgen.spec",
+    "gost12": "7a4844450a5f7a7939fc5240864272e7fda6905d4258e56d19d230b9adcc3116",
+    "preprocessed_sha256": "b2a51211b34277d7212621e5da44dc88f42ad4ee8edc0742e13a3144f23582cf",
+    "sha256": "449e04030093668b38e80674a0943dd69f1e8075726194a8931c49907aa075aa"
+  }
+}

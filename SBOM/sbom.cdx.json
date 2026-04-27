@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.gnome.org/GNOME/gi-docgen"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "gi-docgen",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gi-docgen"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2025.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "449e04030093668b38e80674a0943dd69f1e8075726194a8931c49907aa075aa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d9a35281265c6cf456e4986d6da8947b58bad058219e6c0d98536cd3d544846f"
+        }
+      ],
+      "purl": "pkg:rpm/gi-docgen@2025.3-1",
+      "type": "library",
+      "version": "2025.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2fdb4f0f6b61184ab862fcfb41dafe1a795636de9fd8d21a8ca4feea3b6bf858"
+        }
+      ],
+      "name": "gi_docgen-2025.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/g/gi-docgen/gi_docgen-2025.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gi_docgen-2025.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.gnome.org/GNOME/gi-docgen"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 OR GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "gi-docgen",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gi-docgen"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2025.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "449e04030093668b38e80674a0943dd69f1e8075726194a8931c49907aa075aa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d9a35281265c6cf456e4986d6da8947b58bad058219e6c0d98536cd3d544846f"
+        }
+      ],
+      "purl": "pkg:rpm/gi-docgen@2025.3-1",
+      "type": "library",
+      "version": "2025.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
